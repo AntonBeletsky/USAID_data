@@ -1,0 +1,1663 @@
+{
+  "document": {
+    "title": "USAID в Украине: реестр СМИ, публичных авторов и медиапроектов",
+    "subtitle": "Единая сводка организаций, проектов, журналистов и агрегированных групп с документированными прямыми или косвенными связями с USAID",
+    "language": "ru",
+    "created_on": "2026-12-05",
+    "data_basis": "Переработанный и суженный реестр usaid_ukraine_registry.json; не новый независимый аудит всех договоров.",
+    "version": "1.0.0"
+  },
+  "scope": {
+    "included": [
+      "СМИ и медиаплатформы, прямо названные получателями субгрантов или проектных договоров.",
+      "Медиаорганизации, организации медиасектора и фактчекинговые проекты, названные участниками программ USAID или партнёрских сетей.",
+      "Блогеры, журналисты и создатели, прямо упомянутые как участники контентных проектов USAID.",
+      "Публичные проекты и каналы распространения контента, когда их роль подтверждается источником.",
+      "Агрегированные группы медиа/журналистов, когда источник не раскрывает индивидуальный список."
+    ],
+    "excluded": [
+      "Общественные организации, не имеющие подтверждённой медийной/публично-коммуникационной функции в использованных материалах.",
+      "Широкие государственные, цифровые, инфраструктурные и децентрализационные проекты, не относящиеся непосредственно к СМИ/создателям публичного контента.",
+      "Люди, чьи имена не указаны в источниках: личность не выводится по косвенным признакам."
+    ],
+    "meaning_of_connection": "Связь с USAID может означать прямой грант, субгрант через исполнителя, проектный договор, участие в поддержанном контент-проекте, партнёрство в сети, техническую поддержку или только вторичное сообщение. Эти типы не равнозначны."
+  },
+  "methodology": {
+    "principle": "Жёсткое правило: не превращать партнёрство, участие, упоминание в отчёте, охват аудитории или получение обучения в утверждение о личном получении денег.",
+    "evidence_grades": {
+      "A": "Первичный официальный документ, опубликованный отчёт получателя, официальный аудит или точная финансовая запись.",
+      "B": "Первичный официальный документ подтверждает программу, поддержанный контент, проект или участие; сумма конкретного получателя обычно не раскрыта.",
+      "C": "Косвенная связь, участие в сетевой/многосторонней программе или связь через организацию/бренд; отдельный грант не установлен.",
+      "D": "Вторичное сообщение либо неполное подтверждение; требует первичного договора, финансовой записи или прямого подтверждения."
+    },
+    "recipient_status_values": [
+      "подтверждённый грантополучатель",
+      "подтверждены проектные договоры",
+      "поддержанный контент/проект; индивидуальная сумма не раскрыта",
+      "назван партнёром; прямое денежное получение не установлено",
+      "косвенная связь через получателя/проект",
+      "только вторичное сообщение",
+      "агрегированная группа; индивидуальные участники не названы"
+    ],
+    "accounting_rules": [
+      "Сумма основного award Internews Network не равна сумме всех субгрантов, выплаченных локальным редакциям.",
+      "Аудированные расходы Internews Network за 2018–2022 годы не являются дополнительным грантом сверх основного award.",
+      "Категории расходов на субгранты и полевые гранты входят в аудированные расходы и не должны повторно складываться с их общей суммой.",
+      "Суммы договоров Suspilne являются институциональными/проектными суммами, а не персональными гонорарами ведущих и журналистов.",
+      "Агрегаты вроде 500+ медиа и 3 399 журналистов не являются персональным списком получателей денег."
+    ],
+    "no_inference_rules": [
+      "Не делать вывод о политической позиции, редакционной зависимости или контроле СМИ только из факта гранта.",
+      "Не считать упоминание в отчёте доказательством прямого гранта.",
+      "Не считать просмотры, подписчиков или охват суммой финансирования.",
+      "Не приписывать конкретному человеку деньги организации без персонального договора, платёжной записи или payroll-документа."
+    ]
+  },
+  "source_catalog": [
+    {
+      "source_id": "S01",
+      "title": "Program Review of USAID Information Integrity and Resilience Activities",
+      "publisher": "NORC at the University of Chicago, prepared for USAID",
+      "published_or_accessed": "2023-08",
+      "source_type": "official_program_evaluation",
+      "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+      "relevant_content": [
+        "MPU delivery model and subgranting",
+        "2022 named subgrant amounts for Internews Ukraine, Detector Media and National Association of Media",
+        "Toronto Television, Bihus.info, OstroV, IMI and CEDEM examples"
+      ],
+      "limitations": "Program evaluation, not a complete grant ledger. Some named organisations are described as partners or examples without individual award amounts."
+    },
+    {
+      "source_id": "S02",
+      "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments",
+      "publisher": "USAID",
+      "published_or_accessed": "2022-02-22",
+      "source_type": "official_internal_memo_released_as_document",
+      "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+      "relevant_content": [
+        "$60m snapshot of Ukraine media-related programmes",
+        "53 local media support organisations and 500+ independent media outlets reached since 2018",
+        "Newspalm and unnamed MPU-supported blogger",
+        "Dialogue with Donbas and Roman Tsymbaliuk",
+        "TCA/PitchUA",
+        "CSC and CCD technical assistance",
+        "named civil-society/media partners",
+        "Hromadske as Russian Language News Exchange core partner"
+      ],
+      "limitations": "Internal programme descriptions and reach metrics; it does not disclose individual blogger compensation or a full outlet-by-outlet ledger."
+    },
+    {
+      "source_id": "S03",
+      "title": "Ukraine: Audit of Costs Incurred by Internews Network from January 1, 2018, to December 31, 2022",
+      "publisher": "USAID Office of Inspector General / independent audit firm Premier Group Services",
+      "published_or_accessed": "2025-02-28",
+      "source_type": "official_audit",
+      "url": "https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf",
+      "relevant_content": [
+        "Internews Network as prime implementer",
+        "$75m funded amount for The Media Program in Ukraine award",
+        "$29,730,990.71 incurred costs during 2018-2022",
+        "subaward and grant cost categories",
+        "no questioned costs in tested costs",
+        "significant internal-control deficiency concerning conflicts of interest"
+      ],
+      "limitations": "Audit covers Internews Network and the stated period; it is not an audit of every local subrecipient or every programme year."
+    },
+    {
+      "source_id": "S04",
+      "title": "Suspilne Ukraine 2024 Annual Report on Grant Projects",
+      "publisher": "JSC UA:PBC / Suspilne Ukraine",
+      "published_or_accessed": "2025",
+      "source_type": "recipient_annual_grant_report",
+      "url": "https://corp.suspilne.media/wp-content/uploads/2025/08/eng-annual-report-2024.pdf",
+      "relevant_content": [
+        "contract-level USAID/Internews and USAID/Chemonics projects with amounts, dates and descriptions",
+        "equipment, content production, political show and interregional investigations",
+        "Occupation Diaries",
+        "UkrSSR. Imprint in Music"
+      ],
+      "limitations": "Amounts are project contract amounts reported by the broadcaster; do not imply personal payments to presenters, journalists or contributors."
+    },
+    {
+      "source_id": "S06",
+      "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study",
+      "publisher": "Pact / ENGAGE",
+      "published_or_accessed": "2021-09-30",
+      "source_type": "programme_study",
+      "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+      "relevant_content": [
+        "ENGAGE support to 136 organisations in 21 oblasts since 2016",
+        "project funding and institutional/technical capacity support",
+        "42 organisations that implemented ENGAGE-supported projects and completed the study questionnaire",
+        "named survey cohort"
+      ],
+      "limitations": "The 42 organisations are a study-response cohort, not the complete 136-organisation programme population. Individual grants and amounts are not provided."
+    },
+    {
+      "source_id": "S07",
+      "title": "44 Ukrainian media outlets to receive mini-grants from the Institute of Mass Information",
+      "publisher": "Institute of Mass Information (IMI)",
+      "published_or_accessed": "2023-11-27",
+      "source_type": "recipient_intermediary_announcement",
+      "url": "https://imi.org.ua/news/44-ukrayinski-media-otrymayut-minigranty-vid-instytutu-masovoyi-informatsiyi-i57225",
+      "relevant_content": [
+        "44 regional media outlets and media NGOs selected for mini-grants",
+        "competition run by IMI with Internews and USAID support",
+        "20 oblasts; 114 applications",
+        "content, investigations, equipment and digital development as supported needs"
+      ],
+      "limitations": "The announcement does not publish the names or individual amounts of the 44 final recipients."
+    },
+    {
+      "source_id": "S08",
+      "title": "USAID award 72012118CA00001: The Media Program in Ukraine",
+      "publisher": "USAspending.gov",
+      "published_or_accessed": "live federal award record; accessed 2026-12-05",
+      "source_type": "federal_award_database",
+      "url": "https://www.usaspending.gov/award/ASST_NON_72012118CA00001_7200",
+      "relevant_content": [
+        "federal award transaction history",
+        "award/subaward record count shown by the federal register",
+        "transaction obligations and agency award metadata"
+      ],
+      "limitations": "Dynamic database record; transaction obligations, outlays, award ceiling/funding and subaward records are different measures. Recipient parsing is not complete in the page snapshot used here."
+    },
+    {
+      "source_id": "S14",
+      "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?",
+      "publisher": "Mezha",
+      "published_or_accessed": "2026-12-02",
+      "source_type": "secondary_investigative_reporting",
+      "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+      "relevant_content": [
+        "cross-checking of USAID files, federal award record and recipient reports",
+        "Biliaivka.City and Intent editor statements",
+        "Newspalm described as Detector Media project",
+        "hromadske and Russian Language News Exchange context",
+        "media programme payment/outlay and sub-award record interpretation"
+      ],
+      "limitations": "Secondary reporting. Claims are individually tagged as secondary where a primary award document is not publicly linked."
+    }
+  ],
+  "records": [
+    {
+      "record_id": "internews-network",
+      "name": "Internews Network",
+      "alternate_names": [],
+      "record_kind": "media_support_intermediary",
+      "category": "международная организация — исполнитель медиапрограммы",
+      "role_in_public_space": "Не является украинским СМИ в обычном смысле; выступала основным исполнителем программы и распределителем субгрантов местным партнёрам.",
+      "basis_for_public_influence": "Влияние опосредованное: через финансирование, обучение, оборудование, техническую помощь и грантовые механизмы для медиасектора.",
+      "usaid_connection": {
+        "relationship_level": "prime_usaid_award_and_grant_distribution",
+        "description": "Основной исполнитель Media Program in Ukraine (MPU); выдавал субгранты местным организациям и СМИ.",
+        "recipient_status": "подтверждённый основной получатель гранта USAID; не конечное медиа-получатель всех сумм программы",
+        "personal_payment_status": null
+      },
+      "financial_support": [
+        {
+          "amount": 75000000,
+          "currency": "USD",
+          "period": {
+            "from": "2017-10-01",
+            "to": "2025-09-30"
+          },
+          "instrument": "основное соглашение USAID по Media Program in Ukraine",
+          "qualification": "сумма финансирования award, указанная OIG",
+          "financial_record_id": "F10"
+        },
+        {
+          "amount": 29730990.71,
+          "currency": "USD",
+          "period": {
+            "from": "2018-01-01",
+            "to": "2022-12-31"
+          },
+          "instrument": "расходы, отражённые в аудите",
+          "qualification": "аудированные понесённые расходы за период, не дополнительный грант",
+          "financial_record_id": "F11"
+        },
+        {
+          "amount": 15984077.12,
+          "currency": "USD",
+          "period": {
+            "from": "2018-01-01",
+            "to": "2022-12-31"
+          },
+          "instrument": "категория расходов на субгранты",
+          "qualification": "категория внутри аудированных расходов F11; не складывать с F11",
+          "financial_record_id": "F12"
+        },
+        {
+          "amount": 1752105.64,
+          "currency": "USD",
+          "period": {
+            "from": "2018-01-01",
+            "to": "2022-12-31"
+          },
+          "instrument": "категория расходов на полевые гранты",
+          "qualification": "категория внутри аудированных расходов F11; не складывать с F11",
+          "financial_record_id": "F13"
+        },
+        {
+          "amount": 404509.0,
+          "currency": "USD",
+          "period": {
+            "from": "2018-01-01",
+            "to": "2022-12-31"
+          },
+          "instrument": "категория расходов cost-share subgrant",
+          "qualification": "отдельная категория аудиторской ведомости; не прибавлять автоматически к общей сумме",
+          "financial_record_id": "F14"
+        }
+      ],
+      "public_projects_or_outputs": [
+        "Media Program in Ukraine (MPU): поддержка местных медиа, журналистов, медиа-организаций и субгрантовых проектов."
+      ],
+      "documented_reach": [
+        "В документах USAID зафиксированы 53 местные организации поддержки СМИ и более 500 независимых медиа, охваченных разными формами поддержки с 2018 года; это агрегированный охват, а не реестр индивидуальных грантополучателей."
+      ],
+      "evidence_grade": "A",
+      "sources": [
+        {
+          "source_id": "S03",
+          "url": "https://oig.usaid.gov/sites/default/files/2025-03/3-000-25-009-U.pdf",
+          "title": "Ukraine: Audit of Costs Incurred by Internews Network from January 1, 2018, to December 31, 2022"
+        },
+        {
+          "source_id": "S08",
+          "url": "https://www.usaspending.gov/award/ASST_NON_72012118CA00001_7200",
+          "title": "USAID award 72012118CA00001: The Media Program in Ukraine"
+        },
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не путать Internews Network с отдельной украинской организацией Internews Ukraine.",
+        "75 млн USD — сумма основного award; 29,73 млн USD — аудированные расходы за 2018–2022 годы. Категории субгрантов и полевых грантов входят в расходы и не должны повторно суммироваться.",
+        "Наличие основного контракта не доказывает, что все 500+ упомянутых медиа получили денежные гранты."
+      ]
+    },
+    {
+      "record_id": "internews-ukraine",
+      "name": "Internews Ukraine / ГО «Інтерньюз-Україна»",
+      "alternate_names": [],
+      "record_kind": "media_support_ngo",
+      "category": "украинская организация развития медиасектора",
+      "role_in_public_space": "Поддержка журналистики, региональных медиа, медиаграмотности и англоязычного информационного контента.",
+      "basis_for_public_influence": "Организация работала с редакциями и аудиториями, а также связана с проектом UkraineWorld.",
+      "usaid_connection": {
+        "relationship_level": "documented_subgrant_recipient",
+        "description": "В оценке USAID указана как получатель субгранта по Media Program in Ukraine.",
+        "recipient_status": "подтверждённый субгрантополучатель",
+        "personal_payment_status": null
+      },
+      "financial_support": [
+        {
+          "amount": 1600000,
+          "currency": "USD",
+          "period": "2022",
+          "instrument": "субгрант по MPU",
+          "qualification": "точная сумма, опубликованная в оценке программы",
+          "financial_record_id": "F01"
+        }
+      ],
+      "public_projects_or_outputs": [
+        "Медиаграмотность и критическое потребление информации.",
+        "Поддержка освещения государственных реформ.",
+        "Обучение цифровой безопасности журналистов.",
+        "UkraineWorld — связанный англоязычный медиапроект; отдельная сумма для бренда не установлена."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "A",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Сумма относится к организации, а не автоматически к каждому её проекту, автору или журналисту.",
+        "UkraineWorld не следует считать отдельным грантополучателем без отдельного договора."
+      ]
+    },
+    {
+      "record_id": "detector-media",
+      "name": "Detector Media / ГО «Детектор медіа»",
+      "alternate_names": [],
+      "record_kind": "media_ngo_and_platform",
+      "category": "медиаплатформа, мониторинг и медиаграмотность",
+      "role_in_public_space": "Мониторинг медиасреды, профессиональных стандартов, фактчекинг, медиаграмотность и публичные разъяснительные материалы.",
+      "basis_for_public_influence": "Имеет собственные публикации и проекты, влияющие на аудитории и профессиональную среду СМИ.",
+      "usaid_connection": {
+        "relationship_level": "documented_subgrant_recipient",
+        "description": "В оценке USAID названа получателем субгранта по MPU; также упоминается среди партнёров медиапрограммы.",
+        "recipient_status": "подтверждённый субгрантополучатель",
+        "personal_payment_status": null
+      },
+      "financial_support": [
+        {
+          "amount": 1000000,
+          "currency": "USD",
+          "period": "2022",
+          "instrument": "субгрант по MPU",
+          "qualification": "источник указывает более 1 млн USD; точная сумма не опубликована",
+          "financial_record_id": "F02"
+        }
+      ],
+      "public_projects_or_outputs": [
+        "Мониторинг СМИ и профессиональных стандартов.",
+        "Медиаграмотность и поддержка реформ медиасектора.",
+        "Newspalm: сатирический/видеопроект по теме дезинформации; связь с Detector Media указана вторичным источником, отдельный грант Newspalm не подтверждён."
+      ],
+      "documented_reach": [
+        "USAID сообщало примерно о 2 млн просмотров Newspalm и распространении материалов 14 региональными телеканалами."
+      ],
+      "evidence_grade": "A",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не приписывать всю сумму субгранта отдельному проекту Newspalm.",
+        "Связь Newspalm с Detector Media помечена как вторичная; USAID-меморандум описывает сам проект и охват, но не раскрывает юридического получателя и бюджет."
+      ]
+    },
+    {
+      "record_id": "national-association-of-media",
+      "name": "National Association of Media / Національна асоціація медіа",
+      "alternate_names": [],
+      "record_kind": "media_association",
+      "category": "отраслевая ассоциация вещателей и медиа",
+      "role_in_public_space": "Поддержка региональных вещателей, редакционного качества, правовая помощь и обучение управленцев медиа.",
+      "basis_for_public_influence": "Влияние преимущественно через профессиональную инфраструктуру и редакции-члены ассоциации.",
+      "usaid_connection": {
+        "relationship_level": "documented_subgrant_recipient",
+        "description": "В оценке USAID названа получателем субгранта по MPU.",
+        "recipient_status": "подтверждённый субгрантополучатель",
+        "personal_payment_status": null
+      },
+      "financial_support": [
+        {
+          "amount": 779000,
+          "currency": "USD",
+          "period": "2022",
+          "instrument": "субгрант по MPU",
+          "qualification": "точная сумма, опубликованная в оценке программы",
+          "financial_record_id": "F03"
+        }
+      ],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "A",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Это отраслевая ассоциация, а не единая редакция или телеканал.",
+        "Сумма не является личным доходом руководителей или журналистов ассоциации."
+      ]
+    },
+    {
+      "record_id": "suspilne",
+      "name": "JSC UA:PBC / Suspilne Ukraine / Суспільне",
+      "alternate_names": [],
+      "record_kind": "public_service_broadcaster",
+      "category": "общественный вещатель",
+      "role_in_public_space": "Общественное телевидение, радио, цифровые публикации, документальные проекты и политические дискуссии.",
+      "basis_for_public_influence": "Широкое общественное распространение через телевизионные, радио- и цифровые каналы вещателя.",
+      "usaid_connection": {
+        "relationship_level": "documented_project_contracts_through_usaid_funded_channels",
+        "description": "В годовом отчёте Суспільного перечислены несколько проектных договоров, где указаны USAID/Internews Network и/или USAID/Chemonics как донорский/финансовый канал.",
+        "recipient_status": "подтверждены проектные договоры; суммы относятся к договорам вещателя и не к личным выплатам ведущим",
+        "personal_payment_status": null
+      },
+      "financial_support": [
+        {
+          "amount": 749564.72,
+          "currency": "USD",
+          "period": {
+            "from": "2023-08-04",
+            "to": "2025-07-31"
+          },
+          "instrument": "проектный договор на оборудование и ПО",
+          "qualification": "сумма договора из отчёта вещателя",
+          "financial_record_id": "F04"
+        },
+        {
+          "amount": 247785.69,
+          "currency": "USD",
+          "period": {
+            "from": "2023-12-01",
+            "to": "2025-04-30"
+          },
+          "instrument": "проектный договор на развитие аудитории, дискуссионный и межрегиональный расследовательский контент",
+          "qualification": "сумма всего проекта; не сумма только для одного шоу",
+          "financial_record_id": "F05"
+        },
+        {
+          "amount": 248683.53,
+          "currency": "USD",
+          "period": {
+            "from": "2024-02-01",
+            "to": "2025-03-31"
+          },
+          "instrument": "производство видеоисторий, интервью, комедийных и научно-технологических форматов",
+          "qualification": "сумма проектного договора",
+          "financial_record_id": "F06"
+        },
+        {
+          "amount": 124547.76,
+          "currency": "USD",
+          "period": {
+            "from": "2024-04-11",
+            "to": "2024-10-25"
+          },
+          "instrument": "мультимедийное освещение восстановления и реконструкции; администрирование через Chemonics",
+          "qualification": "сумма проектного договора",
+          "financial_record_id": "F07"
+        },
+        {
+          "amount": 1792343.88,
+          "currency": "UAH",
+          "reported_usd_equivalent": 45728.54,
+          "period": {
+            "from": "2024-04-04",
+            "to": "2024-09-30"
+          },
+          "instrument": "серия иллюстрированных историй о жизни в оккупации",
+          "qualification": "в отчёте дана сумма в гривнах и справочный эквивалент USD",
+          "financial_record_id": "F08"
+        },
+        {
+          "amount": 40600.29,
+          "currency": "USD",
+          "period": {
+            "from": "2023-06-15",
+            "to": "2025-04-30"
+          },
+          "instrument": "музыкальный и документальный медиапроект",
+          "qualification": "сумма проектного договора",
+          "financial_record_id": "F09"
+        }
+      ],
+      "public_projects_or_outputs": [
+        "«Новий відлік» — 33 выпуска в 2024 году; сумма 247 785,69 USD относится к более широкому договору, а не только к передаче.",
+        "«Ціна українського хліба» — документальный цикл; финансирование входит в общий договор F05.",
+        "«Щоденники окупації» — 10 иллюстрированных историй; связан с договором в гривнах F08.",
+        "HereWeRebuild — мультимедийный контент о восстановлении и реконструкции.",
+        "«УкрССР. Відбиток у музиці» — музыкально-документальный проект, договор 40 600,29 USD.",
+        "Оборудование, ПО и региональные комплекты для сбора новостей."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "A",
+      "sources": [
+        {
+          "source_id": "S04",
+          "url": "https://corp.suspilne.media/wp-content/uploads/2025/08/eng-annual-report-2024.pdf",
+          "title": "Suspilne Ukraine 2024 Annual Report on Grant Projects"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не приписывать ведущим, журналистам или приглашённым гостям персональное получение средств.",
+        "Договорные суммы относятся к разным проектам и видам расходов; не следует без оговорок складывать их в сумму личного или редакционного дохода.",
+        "По каждой сумме указан свой период и предмет договора; это не означает, что всё финансирование было выплачено одному физическому лицу."
+      ]
+    },
+    {
+      "record_id": "imi",
+      "name": "Institute of Mass Information (IMI) / Інститут масової інформації",
+      "alternate_names": [],
+      "record_kind": "media_freedom_ngo_and_grant_intermediary",
+      "category": "организация свободы СМИ и поддержка редакций",
+      "role_in_public_space": "Мониторинг свободы слова, безопасности журналистов, региональных медиа и профессиональных стандартов.",
+      "basis_for_public_influence": "Публичное влияние через исследования, защиту журналистов и распределение мини-грантов региональным редакциям.",
+      "usaid_connection": {
+        "relationship_level": "documented_programme_support_and_downstream_grant_intermediation",
+        "description": "USAID-оценка описывает IMI как субгрантополучателя/партнёра по поддержке журналистов; в 2023 году IMI проводил конкурс мини-грантов при поддержке Internews и USAID.",
+        "recipient_status": "связь с программой подтверждена; индивидуальная сумма для IMI в используемых документах не установлена",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Обучение и обеспечение безопасности журналистов.",
+        "Конкурс мини-грантов 2023 года для 44 региональных медиа и медианКО в 20 областях."
+      ],
+      "documented_reach": [
+        "44 региональные редакции/медиаструктуры были объявлены выбранными для мини-грантов в 2023 году; имена получателей и индивидуальные суммы в объявлении не перечислены."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S07",
+          "url": "https://imi.org.ua/news/44-ukrayinski-media-otrymayut-minigranty-vid-instytutu-masovoyi-informatsiyi-i57225",
+          "title": "44 Ukrainian media outlets to receive mini-grants from the Institute of Mass Information"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не считать IMI автоматически получателем всех средств, предназначенных 44 редакциям.",
+        "Источник не публикует полный список 44 юридических лиц и размеры их мини-грантов."
+      ]
+    },
+    {
+      "record_id": "toronto-tv",
+      "name": "Телебачення Торонто / Toronto Television",
+      "alternate_names": [],
+      "record_kind": "digital_media_outlet",
+      "category": "цифровое медиа и сатирический видеоконтент",
+      "role_in_public_space": "Публичные видео и публикации в социальных сетях; развлекательная подача общественно значимых тем.",
+      "basis_for_public_influence": "Поддерживаемые материалы распространялись через видео и Instagram.",
+      "usaid_connection": {
+        "relationship_level": "documented_programme_supported_content; engage_study_cohort",
+        "description": "Оценка USAID описывает медиаграмотностную кампанию Toronto Television; организация также фигурирует среди 42 участников опроса ENGAGE.",
+        "recipient_status": "поддержанный медиапроект подтверждён; отдельная сумма прямого гранта в источниках не раскрыта",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "12 видеороликов и более 200 публикаций в Instagram по медиаграмотности."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S06",
+          "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+          "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Документирован контент/проект, но не отдельная сумма оплаты редакции или конкретным ведущим.",
+        "Участие в опросной когорте ENGAGE не следует считать вторым независимым грантом."
+      ]
+    },
+    {
+      "record_id": "bihus-info",
+      "name": "Bihus.Info",
+      "alternate_names": [],
+      "record_kind": "investigative_media_outlet",
+      "category": "расследовательское медиа",
+      "role_in_public_space": "Видео-расследования и общественный контроль; материалы публикуются на цифровых платформах.",
+      "basis_for_public_influence": "Публичное влияние через расследования и видеопубликации.",
+      "usaid_connection": {
+        "relationship_level": "programme_case_example_output",
+        "description": "Оценка USAID приводит конкретный выпуск Bihus.Info в качестве примера материалов расследовательской журналистики, связанных с программой.",
+        "recipient_status": "участие/поддержанный материал указан в оценке; отдельный грант, сумма или личные выплаты не установлены",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "«Unscammed» — выпуск марта 2021 года о предполагаемых незаконных платежах в процессе получения моряками документов/сертификации."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Наличие выпуска в оценке программы не доказывает отдельный грант Bihus.Info.",
+        "Не выводить из этого факта личные выплаты основателю, ведущим или журналистам."
+      ]
+    },
+    {
+      "record_id": "ostrov",
+      "name": "OstroV",
+      "alternate_names": [],
+      "record_kind": "regional_online_media",
+      "category": "региональное онлайн-медиа",
+      "role_in_public_space": "Региональная новостная повестка и тематические публикации.",
+      "basis_for_public_influence": "Публичное воздействие через редакционную аудиторию; в отчёте описана аудитория по полу.",
+      "usaid_connection": {
+        "relationship_level": "documented_programme_supported_media_campaign",
+        "description": "Оценка USAID описывает девятимесячную кампанию гендерной тематики, реализованную с участием OstroV.",
+        "recipient_status": "поддержанная кампания документирована; конкретная сумма гранта/оплаты не раскрыта",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Девятимесячная кампания по гендерной тематике."
+      ],
+      "documented_reach": [
+        "В оценке USAID указано изменение доли женщин в аудитории издания с 36% до 53% в период кампании; это показатель, сообщённый программным документом, а не самостоятельное доказательство причинности."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Изменение структуры аудитории нельзя автоматически приписывать исключительно кампании.",
+        "Индивидуальная сумма поддержки в источнике не указана."
+      ]
+    },
+    {
+      "record_id": "pylyp-orlyk-institute",
+      "name": "Pylyp Orlyk Institute for Democracy",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "организация мониторинга медиа",
+      "basis_for_public_influence": "Упоминается в оценке программы как организация, отслеживавшая цифровые медиа и профессионализм СМИ.",
+      "usaid_connection": {
+        "relationship_level": "media_monitoring_partner",
+        "description": "Упоминается в оценке программы как организация, отслеживавшая цифровые медиа и профессионализм СМИ.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не установлен отдельный грант или сумма; документ подтверждает партнёрское/исследовательское участие."
+      ]
+    },
+    {
+      "record_id": "volyn-press-club",
+      "name": "Volyn Press Club",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "региональный медиаресурсный/профессиональный центр",
+      "basis_for_public_influence": "Назван среди организаций, проводивших мониторинг цифровых и печатных медиа.",
+      "usaid_connection": {
+        "relationship_level": "media_monitoring_partner",
+        "description": "Назван среди организаций, проводивших мониторинг цифровых и печатных медиа.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не установлен отдельный индивидуальный грант или выплата."
+      ]
+    },
+    {
+      "record_id": "stopfake",
+      "name": "StopFake",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "фактчекинг и мониторинг дезинформации",
+      "basis_for_public_influence": "Назван в описании USAID OTI-поддерживаемой сети медиа и гражданских партнёров.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Назван в описании USAID OTI-поддерживаемой сети медиа и гражданских партнёров.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Партнёрское упоминание не раскрывает отдельную сумму и не доказывает прямой денежный грант организации."
+      ]
+    },
+    {
+      "record_id": "voxukraine",
+      "name": "VoxUkraine",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "аналитическая платформа, фактчекинг и публичная политика",
+      "basis_for_public_influence": "Указан среди партнёров коммуникационной сети USAID OTI; также присутствует в когорте организаций исследования ENGAGE.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_and_engage_study_cohort",
+        "description": "Указан среди партнёров коммуникационной сети USAID OTI; также присутствует в когорте организаций исследования ENGAGE.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S06",
+          "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+          "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Два упоминания в разных программах не означают две подтверждённые выплаты; индивидуальная сумма не установлена."
+      ]
+    },
+    {
+      "record_id": "euromaidan-press",
+      "name": "Euromaidan Press",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "англоязычное онлайн-медиа",
+      "basis_for_public_influence": "Названо в сети партнёров USAID OTI, распространявшей публичные коммуникационные материалы.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Названо в сети партнёров USAID OTI, распространявшей публичные коммуникационные материалы.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Нет индивидуальной суммы или договора в используемом документе."
+      ]
+    },
+    {
+      "record_id": "lviv-media-forum",
+      "name": "Lviv Media Forum",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "медиапрофессиональная организация и форум",
+      "basis_for_public_influence": "Упомянута в сети партнёров USAID OTI, связанной с медиасферой и публичными коммуникациями.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Упомянута в сети партнёров USAID OTI, связанной с медиасферой и публичными коммуникациями.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Партнёрство/участие не равно доказанному прямому гранту."
+      ]
+    },
+    {
+      "record_id": "texty",
+      "name": "Texty.org.ua",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "медиа данных и журналистика данных",
+      "basis_for_public_influence": "Указано среди участников медиасети USAID OTI; известный формат публичного влияния — журналистика данных и объяснительные публикации.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Указано среди участников медиасети USAID OTI; известный формат публичного влияния — журналистика данных и объяснительные публикации.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "В источнике не указана сумма финансирования Texty.org.ua."
+      ]
+    },
+    {
+      "record_id": "infopost",
+      "name": "Infopost Media",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "онлайн-медиа",
+      "basis_for_public_influence": "Названо среди медиа, участвовавших в сети распространения публичных коммуникаций USAID OTI.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Названо среди медиа, участвовавших в сети распространения публичных коммуникаций USAID OTI.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не установлены отдельный грант и сумма."
+      ]
+    },
+    {
+      "record_id": "nakipelo",
+      "name": "Nakipelo / Накипіло",
+      "alternate_names": [],
+      "record_kind": "media_organisation_or_monitoring_partner",
+      "category": "медиа или организация медиасектора",
+      "role_in_public_space": "региональное харьковское онлайн-медиа",
+      "basis_for_public_influence": "Названо среди партнёров USAID OTI в описании коммуникационной сети.",
+      "usaid_connection": {
+        "relationship_level": "named_partner_in_oti_communications_network",
+        "description": "Названо среди партнёров USAID OTI в описании коммуникационной сети.",
+        "recipient_status": "назван партнёром/участником программы; прямое денежное получение не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не установлены индивидуальный договор и сумма."
+      ]
+    },
+    {
+      "record_id": "hromadske",
+      "name": "hromadske / hromadske TV",
+      "alternate_names": [],
+      "record_kind": "independent_media_outlet",
+      "category": "независимое онлайн-медиа",
+      "role_in_public_space": "Публикации, видео и общественно-политический контент.",
+      "basis_for_public_influence": "Публичное распространение новостных и аналитических материалов.",
+      "usaid_connection": {
+        "relationship_level": "indirect_multilateral_network_link",
+        "description": "Указано как украинский партнёр Russian Language News Exchange — региональной сети обмена новостями, поддержанной группой многосторонних доноров и региональными медиапрограммами USAID. В частности, hromadske названо украинским партнёром Russian Language News Exchange — региональной сети обмена новостями, поддержанной группой многосторонних доноров и региональными медиапрограммами USAID.",
+        "recipient_status": "косвенная программная связь через многостороннюю сеть; отдельная выплата USAID самому hromadske не установлена",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Russian Language News Exchange — региональная сеть обмена новостями; hromadske названо украинским партнёром сети, поддержанной многосторонними донорами и региональными медиапрограммами USAID."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не называть hromadske прямым грантополучателем USAID на основании участия в сети обмена новостями.",
+        "Поддержка сети была многосторонней; доля конкретно USAID для hromadske в источниках не выделена.",
+        "Не трактовать поддержку всей сети как отдельный грант hromadske.",
+        "Не установлена доля USAID в общем финансировании сети."
+      ]
+    },
+    {
+      "record_id": "ukraineworld",
+      "name": "UkraineWorld",
+      "alternate_names": [],
+      "record_kind": "media_project_or_brand",
+      "category": "англоязычный медиапроект",
+      "role_in_public_space": "Объяснительные и аналитические материалы об Украине для международной аудитории.",
+      "basis_for_public_influence": "Публичное распространение англоязычного контента; связан с Internews Ukraine.",
+      "usaid_connection": {
+        "relationship_level": "indirect_link_via_subgrant_recipient",
+        "description": "Проект/бренд связан с Internews Ukraine, организацией — подтверждённым субгрантополучателем. В используемом наборе источников нет отдельного договора USAID с UkraineWorld.",
+        "recipient_status": "косвенная связь через организацию-оператора; самостоятельный грант UkraineWorld не установлен",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не считать UkraineWorld самостоятельным юридическим грантополучателем без договора или отдельной записи о получателе.",
+        "Не складывать бюджет проекта отдельно с субгрантом Internews Ukraine."
+      ]
+    },
+    {
+      "record_id": "voxcheck",
+      "name": "VoxCheck",
+      "alternate_names": [],
+      "record_kind": "fact_checking_project_or_brand",
+      "category": "проект фактчекинга",
+      "role_in_public_space": "Проверка публичных заявлений и фактчекинг.",
+      "basis_for_public_influence": "Воздействие на аудиторию через проверку утверждений публичных лиц и распространение фактчекинга.",
+      "usaid_connection": {
+        "relationship_level": "indirect_link_via_voxukraine_and_partner_network",
+        "description": "Связан с VoxUkraine; VoxUkraine указан среди партнёров коммуникационной сети USAID OTI и в когорте ENGAGE. Отдельная сумма для VoxCheck не установлена.",
+        "recipient_status": "косвенная проектная связь; отдельный грант/выплата VoxCheck не доказаны",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S06",
+          "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+          "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Рассматривать как проект/бренд VoxUkraine, а не как отдельного грантополучателя без отдельного юридического договора."
+      ]
+    },
+    {
+      "record_id": "mediavision",
+      "name": "MediaVision / Mediavision",
+      "alternate_names": [],
+      "record_kind": "media_sector_organisation",
+      "category": "организация медиасектора",
+      "role_in_public_space": "Включена в исследовательскую когорту ENGAGE как организация медиасектора.",
+      "basis_for_public_influence": "Потенциальное влияние через медиасферу; конкретные продукты/аудитория в используемом исследовании не детализированы.",
+      "usaid_connection": {
+        "relationship_level": "engage_supported_study_cohort",
+        "description": "Включена в 42 организации, ответившие на исследование по проектам ENGAGE; исследование описывает эту когорту как реализовывавшую проекты при поддержке ENGAGE.",
+        "recipient_status": "участник исследовательской когорты поддержанных проектов; индивидуальный денежный грант и сумма не указаны",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S06",
+          "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+          "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Источник не даёт достаточного описания конкретного медиа-продукта или аудитории.",
+        "Нельзя приписывать точную сумму или утверждать, что поддержка обязательно была только денежным грантом."
+      ]
+    },
+    {
+      "record_id": "zaporizhzhia-investigation-center",
+      "name": "Zaporizhzhia Investigation Center / Запорізький центр розслідувань",
+      "alternate_names": [],
+      "record_kind": "regional_investigative_public_interest_media",
+      "category": "региональный расследовательский/общественно-информационный проект",
+      "role_in_public_space": "Региональная журналистика расследований и общественно значимая информация.",
+      "basis_for_public_influence": "Влияние через расследовательские публикации и местную публичную повестку; детализация в исходном исследовании ограничена.",
+      "usaid_connection": {
+        "relationship_level": "engage_supported_study_cohort",
+        "description": "Назван участником 42-организационной когорты ENGAGE, реализовавшей поддержанные программой проекты.",
+        "recipient_status": "участие в когорте ENGAGE подтверждено; отдельный грант и сумма не указаны",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S06",
+          "url": "https://api.home.ednannia.ua/upload/kch/25/05/05/Online%20study%20of%20ENGAGE%20Grants%20Impact%20on%20Citizens%20Engagement.pdf",
+          "title": "USAID/ENGAGE Grants' Impact on Citizens' Engagement: Online Study"
+        }
+      ],
+      "limitations_and_cautions": [
+        "В исследовании не описаны конкретный размер гранта, содержание отдельных публикаций или количественный охват."
+      ]
+    },
+    {
+      "record_id": "independent-media-council",
+      "name": "Independent Media Council / Незалежна медійна рада",
+      "alternate_names": [],
+      "record_kind": "media_self_regulation_body",
+      "category": "орган саморегулирования медиа",
+      "role_in_public_space": "Экспертные оценки и стандарты для медиа; косвенное влияние на профессиональную среду и общественную дискуссию.",
+      "basis_for_public_influence": "Влияние через экспертные заключения по вопросам медиастандартов.",
+      "usaid_connection": {
+        "relationship_level": "secondary_reported_partner_mention",
+        "description": "Упомянута во вторичном материале как участник исследований дезинформации из меморандума USAID 2022 года.",
+        "recipient_status": "только вторичное подтверждение партнёрского упоминания; грант или сумма не установлены",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "D",
+      "sources": [
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не трактовать партнёрское упоминание как получение гранта.",
+        "В реестре отсутствует первичный отдельный договор или финансовая запись по организации."
+      ]
+    },
+    {
+      "record_id": "bez-brekhni",
+      "name": "«Без Брехні» / Center for Analytics and Investigations",
+      "alternate_names": [],
+      "record_kind": "fact_checking_or_analytics_project",
+      "category": "проект фактчекинга и аналитики",
+      "role_in_public_space": "Публичная проверка информации и аналитические материалы.",
+      "basis_for_public_influence": "Влияние через фактчекинг и анализ публичных сообщений.",
+      "usaid_connection": {
+        "relationship_level": "secondary_reported_partner_mention",
+        "description": "Упомянут во вторичном материале как партнёр, связанный с исследованием дезинформации в меморандуме USAID.",
+        "recipient_status": "только вторичное подтверждение партнёрского упоминания; отдельный грант и сумма не установлены",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "D",
+      "sources": [
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не считать подтверждённым получателем денег только по упоминанию как партнёра.",
+        "Нужен первичный документ USAID или договор получателя для более сильного вывода."
+      ]
+    },
+    {
+      "record_id": "biliaivka-city",
+      "name": "Biliaivka.City",
+      "alternate_names": [],
+      "record_kind": "regional_online_media",
+      "category": "региональное онлайн-медиа",
+      "role_in_public_space": "Местная новостная повестка и информационные сервисы для жителей общины.",
+      "basis_for_public_influence": "Редакционная деятельность и локальная аудитория.",
+      "usaid_connection": {
+        "relationship_level": "secondary_reported_internews_subgrant",
+        "description": "Вторичный материал сообщает, что поддержка Internews Network позволила запустить локальный новостной раздел и финансировать контент в течение года.",
+        "recipient_status": "сообщение о получении поддержки; первичный договор и сумма в наборе источников отсутствуют",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "D",
+      "sources": [
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Финансирование описано вторичным источником; в реестре нет первичного соглашения, суммы или транзакции.",
+        "Не повышать статус до подтверждённого грантополучателя без первичного документа."
+      ]
+    },
+    {
+      "record_id": "intent-media",
+      "name": "Intent / Інтент",
+      "alternate_names": [],
+      "record_kind": "regional_online_media",
+      "category": "одесское региональное онлайн-медиа",
+      "role_in_public_space": "Региональные новости и общественно-политические публикации.",
+      "basis_for_public_influence": "Публичная аудитория регионального новостного издания.",
+      "usaid_connection": {
+        "relationship_level": "secondary_reported_recipient_confirmation",
+        "description": "Вторичный материал сообщает, что главный редактор подтвердил получение поддержки от Internews Network.",
+        "recipient_status": "получение поддержки сообщено со ссылкой на редактора; размер и первичный договор не опубликованы",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "D",
+      "sources": [
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Неизвестно, была ли помощь денежным грантом, услугами или другой поддержкой.",
+        "Сумма не указана; необходим договор или прямое подтверждение с деталями."
+      ]
+    },
+    {
+      "record_id": "severodonetsk-online",
+      "name": "Severodonetsk Online",
+      "alternate_names": [],
+      "record_kind": "regional_online_media",
+      "category": "онлайн-медиа о Северодонецке",
+      "role_in_public_space": "Публикации и новости о Северодонецке и временно оккупированных территориях.",
+      "basis_for_public_influence": "Публичное информационное освещение жизни и событий региона.",
+      "usaid_connection": {
+        "relationship_level": "secondary_reported_possible_grant_exposure",
+        "description": "Вторичный материал сообщает, что редакция предупреждала о риске прекращения регулярного освещения из-за замороженных грантовых платежей.",
+        "recipient_status": "возможная зависимость от грантового финансирования сообщена вторично; конкретный грант USAID и сам платёж не установлены",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "D",
+      "sources": [
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Это самый слабый тип связи в настоящем реестре: сообщение о риске задержки грантов не идентифицирует автоматически источник USAID.",
+        "Не представлять издание как доказанного прямого получателя USAID без контракта/подтверждения."
+      ]
+    },
+    {
+      "record_id": "newspalm",
+      "name": "Newspalm",
+      "alternate_names": [],
+      "record_kind": "satirical_video_media_project",
+      "category": "сатирический видеопроект / медиаграмотность",
+      "role_in_public_space": "Развлекательные видео, направленные на разоблачение дезинформации.",
+      "basis_for_public_influence": "Распространение через онлайн-платформы и региональные телеканалы.",
+      "usaid_connection": {
+        "relationship_level": "documented_usaid_programme_supported_content; recipient_link_secondary",
+        "description": "Меморандум USAID описывает проект и его охват; связь с Detector Media приведена вторичным источником.",
+        "recipient_status": "поддержка контентного проекта упоминается; юридический получатель и отдельная сумма не установлены",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Онлайн-комедийный проект по разоблачению дезинформации."
+      ],
+      "documented_reach": [
+        "Около 2 млн просмотров; материалы использовали 14 региональных телеканалов — показатели из меморандума USAID."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Просмотры не равны сумме гранта и не доказывают личные выплаты авторам.",
+        "Не считать Newspalm отдельной юридической организацией/получателем без документа о получателе."
+      ]
+    },
+    {
+      "record_id": "roman-tsymbaliuk",
+      "name": "Роман Цимбалюк",
+      "alternate_names": [],
+      "record_kind": "individual_journalist",
+      "category": "журналист, ведущий и публичный автор",
+      "role_in_public_space": "Публичный журналистский/видеоконтент и ведение серии о Донбассе.",
+      "basis_for_public_influence": "Аудитория YouTube-каналов автора и партнёрского канала; публичные видео и комментарии аудитории.",
+      "usaid_connection": {
+        "relationship_level": "named_creator_in_usaid_oti_supported_project",
+        "description": "Меморандум USAID указывает, что журналист Роман Цимбалюк участвовал в 12-серийном проекте «Диалоги с Донбасом», поддержанном USAID OTI.",
+        "recipient_status": "участие в поддержанном проекте подтверждено; персональный грант, гонорар или зарплата документом не раскрыты",
+        "personal_payment_status": "не установлен по цитируемым документам"
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "«Диалоги с Донбасом» — 12 выпусков, начало в декабре 2021 года."
+      ],
+      "documented_reach": [
+        "Свыше 1,6 млн охваченных людей; более 105 тыс. взаимодействий; более 12 тыс. комментариев. В меморандуме около 10% аудитории отнесено к России или временно оккупированным территориям."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Охват и участие в проекте не доказывают личное получение средств.",
+        "В источнике нет точной суммы бюджета проекта или персонального вознаграждения Цимбалюка."
+      ]
+    },
+    {
+      "record_id": "unnamed-female-blogger",
+      "name": "Не названная по имени женщина-блогер (упоминание USAID)",
+      "alternate_names": [],
+      "record_kind": "individual_creator",
+      "category": "блогер / создатель видеоконтента",
+      "role_in_public_space": "Контент в TikTok и YouTube на тему дезинформации.",
+      "basis_for_public_influence": "Большой публичный охват на социальных видеоплатформах, по цифрам в меморандуме USAID.",
+      "usaid_connection": {
+        "relationship_level": "named_anonymous_creator_in_usaid_mpu_memo",
+        "description": "Меморандум USAID сообщает о блогере, поддержанной в рамках Media Program in Ukraine, но не называет её.",
+        "recipient_status": "поддержка контента упоминается; личный грант/гонорар и имя не раскрыты",
+        "personal_payment_status": "не установлен по цитируемым документам"
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [
+        "1,3 млн просмотров TikTok и 1,8 млн просмотров YouTube по данным меморандума USAID."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Имя намеренно не выводится и не угадывается.",
+        "В меморандуме не приведены сумма, тип персональной выплаты или договор с блогером."
+      ]
+    },
+    {
+      "record_id": "channel-24",
+      "name": "Channel 24 / 24 канал",
+      "alternate_names": [],
+      "record_kind": "media_distribution_partner",
+      "category": "телеканал и цифровой медиаканал",
+      "role_in_public_space": "Распространение общественно-политического видеоконтента через телевизионные и YouTube-платформы.",
+      "basis_for_public_influence": "Видеоконтент серии «Диалоги з Донбасом» размещался/измерялся на канале.",
+      "usaid_connection": {
+        "relationship_level": "distribution_and_audience_measurement_partner_only",
+        "description": "Указан как один из YouTube-каналов, на которых распространялись/учитывались материалы проекта «Диалоги з Донбасом».",
+        "recipient_status": "подтверждён канал распространения/измерения аудитории; получение гранта или платежа каналу не установлено",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "«Диалоги з Донбасом» — размещение выпусков и подсчёт аудитории."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "C",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        },
+        {
+          "source_id": "S14",
+          "url": "https://mezha.net/eng/mysli/d7c4f5f2_which_ukrainian_media_outlets/",
+          "title": "Which Ukrainian media outlets received USAID funding, and what did they spend it on?"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не называть 24 канал грантополучателем на основании присутствия контента на его YouTube-канале.",
+        "Нет суммы оплаты каналу или отдельного грантового договора в используемых источниках."
+      ]
+    },
+    {
+      "record_id": "pitchua",
+      "name": "PitchUA",
+      "alternate_names": [],
+      "record_kind": "content_creator_competition_and_coproduction_mechanism",
+      "category": "конкурс и механизм софинансирования медиаконтента",
+      "role_in_public_space": "Отбор и поддержка предложений на создание публичного контента.",
+      "basis_for_public_influence": "Механизм позволял продюсерам/создателям обращаться за частичным финансированием медиапродукта.",
+      "usaid_connection": {
+        "relationship_level": "usaid_oti_supported_content_funding_mechanism",
+        "description": "USAID OTI описывало открытый конкурс контентных концепций с экспертным отбором и производственной поддержкой; доля взноса могла составлять 10–50% стоимости продукта.",
+        "recipient_status": "механизм поддержки подтверждён; полный список победителей и личных получателей не опубликован в используемом источнике",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Открытый конкурс контентных концепций и частичное софинансирование создания медиапродуктов."
+      ],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Нельзя назвать конкретных блогеров/редакции-победителей без списка заявок/победителей.",
+        "Неизвестно, кто фактически получил средства и в каком размере."
+      ]
+    },
+    {
+      "record_id": "csc-video-series",
+      "name": "Серия видеороликов Центра стратегических коммуникаций",
+      "alternate_names": [],
+      "record_kind": "government_public_communications_project",
+      "category": "публичная коммуникационная кампания государственного учреждения",
+      "role_in_public_space": "Публичные видео о противодействии нарративам Кремля.",
+      "basis_for_public_influence": "Распространение общественных коммуникационных материалов через видеоплатформы.",
+      "usaid_connection": {
+        "relationship_level": "usaid_oti_technical_and_content_support_to_public_institution",
+        "description": "USAID OTI описывало помощь в разработке и распространении трёх видеороликов для Центра стратегических коммуникаций; это поддержка публичной коммуникации государственного учреждения, а не грант частному блогеру.",
+        "recipient_status": "поддержка производства/распространения контента подтверждена; персональные выплаты не указаны",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [
+        "Три видеоролика; первый, по меморандуму USAID, превысил 800 тыс. просмотров."
+      ],
+      "documented_reach": [
+        "Более 800 тыс. просмотров первого ролика по показателю, приведённому в меморандуме USAID."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Это государственный коммуникационный проект, а не независимое СМИ.",
+        "Включён для полноты публичных коммуникационных проектов, но не должен смешиваться с частными СМИ и блогерами."
+      ]
+    },
+    {
+      "record_id": "biliaivka-regional-minigrants-cohort",
+      "name": "44 неназванных региональных медиа и медианКО — мини-гранты 2023 года",
+      "alternate_names": [],
+      "record_kind": "anonymous_recipient_cohort",
+      "category": "агрегированная группа региональных редакций",
+      "role_in_public_space": "Местные новости и общественно значимая информация в 20 областях Украины.",
+      "basis_for_public_influence": "Региональное распространение новостей и контента для местных аудиторий.",
+      "usaid_connection": {
+        "relationship_level": "announced_downstream_mini_grant_cohort",
+        "description": "IMI сообщил, что 44 украинских медиа должны получить мини-гранты в рамках конкурса с поддержкой Internews/USAID.",
+        "recipient_status": "группа выбранных получателей объявлена; индивидуальные имена, договоры, суммы и фактическое перечисление в публикации не раскрыты",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S07",
+          "url": "https://imi.org.ua/news/44-ukrayinski-media-otrymayut-minigranty-vid-instytutu-masovoyi-informatsiyi-i57225",
+          "title": "44 Ukrainian media outlets to receive mini-grants from the Institute of Mass Information"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Не выдумывать названия 44 редакций.",
+        "Объявление о выборе получателей не равно подтверждению суммы и даты выплаты каждому.",
+        "Группа может включать медиаорганизации и организации медиасектора; не все участники обязательно являются отдельными редакциями."
+      ]
+    },
+    {
+      "record_id": "media-programme-aggregate-reach",
+      "name": "Агрегированная группа: 53 организации поддержки СМИ и более 500 независимых медиа",
+      "alternate_names": [],
+      "record_kind": "aggregate_programme_reach",
+      "category": "агрегированный охват медиасектора",
+      "role_in_public_space": "Совокупность местных организаций и независимых редакций, охваченных программой.",
+      "basis_for_public_influence": "Потенциальное публичное влияние через множество редакций, получивших разные виды поддержки.",
+      "usaid_connection": {
+        "relationship_level": "aggregate_mpu_reach_not_named_recipient_list",
+        "description": "Меморандум USAID сообщает, что с 2018 года охвачены 53 местные организации поддержки СМИ и более 500 независимых медиа через гранты, обучение и техническую помощь.",
+        "recipient_status": "агрегированный показатель охвата; это не перечень поимённых грантополучателей и не доказательство денежной выплаты каждой редакции",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [
+        "53 местные организации поддержки СМИ.",
+        "Более 500 независимых медиа охвачено разными формами поддержки."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Число 500+ включает различные формы взаимодействия: гранты, обучение и техническую помощь.",
+        "Не разносить агрегат по вымышленным названиям редакций.",
+        "Нельзя считать все 500+ медиа прямыми получателями денежных грантов."
+      ]
+    },
+    {
+      "record_id": "supported-journalists-aggregate",
+      "name": "Агрегированная группа: журналисты, получившие обучение или иную поддержку",
+      "alternate_names": [],
+      "record_kind": "aggregate_beneficiary_cohort",
+      "category": "агрегированная группа журналистов",
+      "role_in_public_space": "Журналисты, получившие обучение, безопасность/оборудование или иную помощь.",
+      "basis_for_public_influence": "Профессиональная деятельность журналистов может влиять на общественную повестку; индивидуальные имена в агрегате не опубликованы.",
+      "usaid_connection": {
+        "relationship_level": "aggregate_training_and_support_not_personal_grant_roster",
+        "description": "Оценка USAID сообщает о 3 399 журналистах, получивших обучение или иную поддержку в FY2022.",
+        "recipient_status": "агрегированный охват; не доказательство персонального денежного гранта каждому журналисту",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [
+        "3 399 журналистов в FY2022, по оценке USAID."
+      ],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S01",
+          "url": "https://www.usaid.gov/files/drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+          "title": "Program Review of USAID Information Integrity and Resilience Activities"
+        },
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "В агрегат входят обучение и другие виды помощи; персональные выплаты не установлены.",
+        "Нет индивидуального списка журналистов-получателей в использованных источниках."
+      ]
+    },
+    {
+      "record_id": "media-project-network-unnamed-outputs",
+      "name": "Неустановленные медиа и авторы в проектной сети USAID OTI",
+      "alternate_names": [],
+      "record_kind": "unnamed_partner_cohort",
+      "category": "неназванная группа медиа и контент-производителей",
+      "role_in_public_space": "Создание и распространение контента в рамках коммуникационных проектов.",
+      "basis_for_public_influence": "Возможное публичное влияние через публикации и видео, однако индивидуальные названия и охваты не указаны.",
+      "usaid_connection": {
+        "relationship_level": "programme_network_not_named_recipient_register",
+        "description": "Меморандум описывает партнёрскую сеть медиа и гражданских организаций, но не раскрывает исчерпывающий список договоров и индивидуальных сумм.",
+        "recipient_status": "сетевое участие подтверждено на уровне программы; конкретные неизвестные редакции/авторы не могут быть поимённо идентифицированы",
+        "personal_payment_status": null
+      },
+      "financial_support": [],
+      "public_projects_or_outputs": [],
+      "documented_reach": [],
+      "evidence_grade": "B",
+      "sources": [
+        {
+          "source_id": "S02",
+          "url": "https://www.usaid.gov/files/3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+          "title": "Information Memo for Administrator Power: USAID's Response to Disinformation Across Bureaus; Ukraine media and OTI attachments"
+        }
+      ],
+      "limitations_and_cautions": [
+        "Это агрегированная категория, а не конкретное юридическое лицо.",
+        "Не следует использовать запись как утверждение о финансировании неизвестных медиа или блогеров."
+      ]
+    }
+  ],
+  "summary": {
+    "total_records": 38,
+    "record_kind_counts": {
+      "media_support_intermediary": 1,
+      "media_support_ngo": 1,
+      "media_ngo_and_platform": 1,
+      "media_association": 1,
+      "public_service_broadcaster": 1,
+      "media_freedom_ngo_and_grant_intermediary": 1,
+      "digital_media_outlet": 1,
+      "investigative_media_outlet": 1,
+      "regional_online_media": 4,
+      "media_organisation_or_monitoring_partner": 9,
+      "independent_media_outlet": 1,
+      "media_project_or_brand": 1,
+      "fact_checking_project_or_brand": 1,
+      "media_sector_organisation": 1,
+      "regional_investigative_public_interest_media": 1,
+      "media_self_regulation_body": 1,
+      "fact_checking_or_analytics_project": 1,
+      "satirical_video_media_project": 1,
+      "individual_journalist": 1,
+      "individual_creator": 1,
+      "media_distribution_partner": 1,
+      "content_creator_competition_and_coproduction_mechanism": 1,
+      "government_public_communications_project": 1,
+      "anonymous_recipient_cohort": 1,
+      "aggregate_programme_reach": 1,
+      "aggregate_beneficiary_cohort": 1,
+      "unnamed_partner_cohort": 1
+    },
+    "evidence_grade_counts": {
+      "A": 5,
+      "B": 22,
+      "C": 6,
+      "D": 5
+    },
+    "direct_or_documented_funding_records": 5,
+    "individual_creators_named": 2,
+    "anonymous_or_aggregate_groups": 4,
+    "important_note": "Числа отражают записи реестра, а не количество уникальных грантов, контрактов или фактических платежей."
+  },
+  "known_gaps": [
+    "Нет полного опубликованного поимённого списка 500+ медиа, упомянутых как охваченные MPU.",
+    "Не опубликован полный список 44 региональных медиа/медианКО, отобранных для мини-грантов 2023 года, и их индивидуальные суммы.",
+    "Не раскрыты все субгрантовые соглашения Internews Network и Chemonics с конечными редакциями и авторами.",
+    "Для Biliaivka.City, Intent и Severodonetsk Online в использованном наборе отсутствуют первичные договоры/платёжные записи.",
+    "Не раскрыто имя блогера, которого USAID упоминает в меморандуме о поддержанных видео по дезинформации.",
+    "Не найдены документы о персональном гонораре Романа Цимбалюка за участие в «Диалогах з Донбасом».",
+    "Для большинства медиа-партнёров OTI и ENGAGE участие документировано, но индивидуальные суммы и типы транзакций не раскрыты."
+  ],
+  "interpretation": "Это единая сводка организаций, проектов, авторов и групп, которые влияют на публичную аудиторию и имеют в источниках прямую или косвенную связь с программами USAID. Она не означает, что каждый элемент получил денежный грант, что все участники получили личные выплаты или что финансирование определяло редакционную позицию."
+}
